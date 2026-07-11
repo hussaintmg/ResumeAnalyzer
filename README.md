@@ -118,7 +118,7 @@ Use the included PDFs for demo:
 ### HR Dashboard
 
 ![AI Recruitment Assistant dashboard](screenshots/dashboard_home_2.png)
-
+<!-- 
 ## Demo Video Checklist
 
 1. Project introduction
@@ -134,4 +134,4 @@ Use the included PDFs for demo:
 11. Radar chart comparison
 12. Chat with Resume
 13. HR feedback and email draft
-14. Interview questions
+14. Interview questions -->
