@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.example
+.streamlit/secrets.toml
+outputs/*.csv
+outputs/*.json
+!outputs/.gitkeep
+data/users.json
+PROJECT_EXPLANATION.md
